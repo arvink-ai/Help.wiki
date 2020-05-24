@@ -11,11 +11,7 @@ If you don't see your shared folders (automounted) inside /mnt/hgfs , run VMware
 
 sudo vmware-config-tools.pl
 
-update your fstab using the details below:
-
-gksu gedit /etc/fstab
-
-(I am using ubuntu desktop so use other text editor to enter the next line at the end of the file)
+update your /etc/fstab using the details below:
 
 .host:/{shared-folder} /{path-to-mount-on} vmhgfs defaults,ttl=5,uid=1000,gid=1000   0 0
 
